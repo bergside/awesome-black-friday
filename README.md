@@ -391,7 +391,7 @@ Annual savings are compared with monthly billing and require upfront payment. Of
   <details>
   <summary><strong>30% off all plans for Black Friday</strong></summary>
 
-  New customers get 30% off all plans with code BF2026, Nov 27 - Dec 1, 2026.
+  30% off all plans with code BF2026, Nov 27 - Dec 1, 2026.
 
   [Offer details](https://refer.is/pricing).
 
