@@ -95,6 +95,18 @@ Annual savings are compared with monthly billing and require upfront payment. Of
 
   </details>
 
+
+- <img src="assets/favicons/hol-guard.png" width="16" height="16" alt=""> **[HOL Guard](https://hol.org/guard)** - A firewall for any AI agent. It checks agent tool calls before they run.
+
+  <details>
+  <summary><strong>30% off</strong> · code <code>PROTECT-YOUR-AGENT</code></summary>
+
+  Use PROTECT-YOUR-AGENT when you sign up. Free to start. No end date is published for this code.
+
+  [Offer details](https://hol.org/guard).
+
+  </details>
+
 ## AI & automation
 
 - <img src="assets/favicons/ai-fiesta.png" width="16" height="16" alt=""> **[AI Fiesta](https://aifiesta.link/bergside)** - Chat, research, and create with multiple AI models.
