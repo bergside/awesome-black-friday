@@ -169,6 +169,17 @@ Annual savings are compared with monthly billing and require upfront payment. Of
 
   </details>
 
+- <img src="assets/favicons/taskade.png" width="16" height="16" alt=""> **[Taskade](https://www.taskade.com/pricing)** - Taskade Genesis turns one prompt into a working app for CRMs, client portals, invoices, and booking pages.
+
+  <details>
+  <summary><strong>30% off your first year on a yearly plan</strong> · code <code>CYBER</code></summary>
+
+  New subscribers only. Code CYBER takes 30% off the first payment on a yearly plan. Open https://www.taskade.com/pricing, pick a yearly plan, and type CYBER on the payment page. Monthly Starter, Pro, and Business do not qualify. Enterprise and one-time licenses do not qualify. Ends December 31, 2026, 11:59 PM Pacific. Pro is $10 a month when billed yearly ($120) before the code.
+
+  [Offer details](https://www.taskade.com/pricing).
+
+  </details>
+
 ## Email & customer support
 
 - <img src="assets/favicons/chatbase.png" width="16" height="16" alt=""> **[Chatbase](https://link.chatbase.co/bergside)** - AI support agents trained on your product.
