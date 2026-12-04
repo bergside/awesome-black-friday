@@ -98,9 +98,9 @@ Annual savings are compared with monthly billing and require upfront payment. Of
 - <img src="assets/favicons/scanify.png" width="16" height="16" alt=""> **[Scanify](https://scanify.to/pricing)** - Check a link, file, QR code or IP before you open it.
 
   <details>
-  <summary><strong>Black Friday: 50% off Lifetime Pro or 3 months of Pro</strong></summary>
+  <summary><strong>Christmas: 50% off Lifetime Pro and 7-day pass; 30% off monthly Pro</strong></summary>
 
-  Lifetime Pro is $14.50 instead of $29 with code BLACKFRIDAY, one payment. Monthly Pro is $10/month instead of $20 for the first 3 months with code BFPRO, then $20/month. Ends Dec 9, 2026.
+  Christmas: 30% off monthly Pro, $6.99/month for 3 months, then $10/month (CHRISTMASPRO); 50% off Lifetime Pro, $59 to $29.50 (CHRISTMAS); 50% off the 7-day pass, $5 to $2.50 (CHRISTMASPASS). Ends January 9, 2027 (UTC).
 
   [Offer details](https://scanify.to/pricing).
 
