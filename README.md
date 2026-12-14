@@ -556,6 +556,16 @@ Annual savings are compared with monthly billing and require upfront payment. Of
   [Offer details](https://www.voiceos.com/pricing).
 
   </details>
+  
+  - <img src="assets/favicons/babapic.png" width="16" height="16" alt=""> **[BabaPic](https://www.babapic.cc)** - Batch-compress, convert, resize, and rename images locally on Mac. Free for 30 images per day.
+
+  <details>
+  <summary><strong>Christmas deal: 50% off Pro</strong> · code <code>BABAPIC2026</code></summary>
+
+  Christmas sale: Pro is about $9.50 (was $19) with code BABAPIC2026, a one-time purchase covering 3 Macs. Ends 2026-12-31.
+
+  [Offer details](https://www.babapic.cc/buy/).
+  </details>
 
 ## Contributing
 
