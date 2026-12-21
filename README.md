@@ -95,14 +95,14 @@ Annual savings are compared with monthly billing and require upfront payment. Of
 
   </details>
 
-- <img src="assets/favicons/scanify.png" width="16" height="16" alt=""> **[Scanify](https://scanify.to/pricing)** - Check a link, file, QR code or IP before you open it.
+- <img src="assets/favicons/scanify.png" width="16" height="16" alt=""> **[Scanify](https://scanify.to/checkout?plan=lifetime&code=HOLIDAY)** - Check a link, file, QR code or IP before you open it.
 
   <details>
-  <summary><strong>Christmas: 50% off Lifetime Pro and 7-day pass; 30% off monthly Pro</strong></summary>
+  <summary><strong>50% off Lifetime Pro with code HOLIDAY</strong></summary>
 
-  Christmas: 30% off monthly Pro, $6.99/month for 3 months, then $10/month (CHRISTMASPRO); 50% off Lifetime Pro, $59 to $29.50 (CHRISTMAS); 50% off the 7-day pass, $5 to $2.50 (CHRISTMASPASS). Ends January 9, 2027 (UTC).
+  Lifetime Pro costs $14.50 once instead of $29. The link applies the code, and you sign in to claim it. Ends January 1, 2027 (UTC).
 
-  [Offer details](https://scanify.to/pricing).
+  [Offer details](https://scanify.to/checkout?plan=lifetime&code=HOLIDAY).
 
   </details>
 
