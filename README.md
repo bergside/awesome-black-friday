@@ -95,6 +95,17 @@ Annual savings are compared with monthly billing and require upfront payment. Of
 
   </details>
 
+- <img src="assets/favicons/scanify.png" width="16" height="16" alt=""> **[Scanify](https://scanify.to/checkout?plan=lifetime&code=HOLIDAY)** - Check a link, file, QR code or IP before you open it.
+
+  <details>
+  <summary><strong>50% off Lifetime Pro with code HOLIDAY</strong></summary>
+
+  Lifetime Pro costs $14.50 once instead of $29. The link applies the code, and you sign in to claim it. Ends January 1, 2027 (UTC).
+
+  [Offer details](https://scanify.to/checkout?plan=lifetime&code=HOLIDAY).
+
+  </details>
+
 ## AI & automation
 
 - <img src="assets/favicons/ai-fiesta.png" width="16" height="16" alt=""> **[AI Fiesta](https://aifiesta.link/bergside)** - Chat, research, and create with multiple AI models.
